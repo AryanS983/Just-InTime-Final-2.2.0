@@ -1,0 +1,34 @@
+[
+  {
+    "createdTs": null,
+    "type": "API",
+    "fileType": null,
+    "storagePath": null,
+    "responses": [
+      {
+        "id": "95f6cec0-fea5-401f-b877-a8dca6ab8d78",
+        "headers": {
+          "content-type": "application/json"
+        },
+        "statusCode": 200,
+        "desc": "",
+        "filePath": null,
+        "latency": 0,
+        "body": "{\n  \"status\": 200\n  \"message\": \"Success\"\n}\n"
+      }
+    ],
+    "ownerId": null,
+    "endpoint": "cms/1",
+    "desc": "",
+    "recordType": "mock",
+    "collectionId": "",
+    "name": "main123",
+    "password": "",
+    "lastUpdatedBy": null,
+    "deleted": false,
+    "method": "GET",
+    "updatedTs": null,
+    "createdBy": null,
+    "id": "Q7syo89w0BjUGwam0Ucy"
+  }
+]

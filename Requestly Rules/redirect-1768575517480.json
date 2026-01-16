@@ -1,0 +1,51 @@
+[
+  {
+    "createdBy": "browserstack-10481150",
+    "creationDate": 1768575517471,
+    "currentOwner": "browserstack-10481150",
+    "description": "",
+    "extensionRules": [
+      {
+        "action": {
+          "redirect": {
+            "url": "http://localhost:3000"
+          },
+          "type": "redirect"
+        },
+        "condition": {
+          "excludedInitiatorDomains": [
+            "requestly.io"
+          ],
+          "excludedRequestDomains": [
+            "requestly.io"
+          ],
+          "isUrlFilterCaseSensitive": true,
+          "regexFilter": ".*?^http:\\/\\/etcm\\.ticollege\\.org\\/cms\\/$.*"
+        }
+      }
+    ],
+    "groupId": "",
+    "id": "Redirect_9wpi3",
+    "isSample": false,
+    "lastModifiedBy": "browserstack-10481150",
+    "modificationDate": 1768578413647,
+    "name": "redirect-1768575517480",
+    "objectType": "rule",
+    "pairs": [
+      {
+        "destination": "http://localhost:3000",
+        "destinationType": "url",
+        "id": "vl9t3",
+        "source": {
+          "key": "Url",
+          "operator": "Matches",
+          "value": "/^http:\\/\\/etcm\\.ticollege\\.org\\/cms\\/$/"
+        }
+      }
+    ],
+    "preserveCookie": false,
+    "ruleType": "Redirect",
+    "schemaVersion": "3.0.0",
+    "status": "Active"
+  }
+]

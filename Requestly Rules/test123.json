@@ -1,0 +1,34 @@
+[
+  {
+    "recordType": "mock",
+    "createdTs": null,
+    "collectionId": "",
+    "responses": [
+      {
+        "latency": 0,
+        "id": "d27d66f9-571b-4d74-995d-3f8113498e0c",
+        "headers": {
+          "content-type": "application/json"
+        },
+        "desc": "",
+        "body": "{\n  \"status\": 200\n  \"message\": \"OK\"\n}\n",
+        "statusCode": "500",
+        "filePath": null
+      }
+    ],
+    "createdBy": null,
+    "name": "test123",
+    "desc": "",
+    "id": "JjFT0vusJxRKFtWw4BNr",
+    "type": "API",
+    "updatedTs": null,
+    "fileType": null,
+    "method": "GET",
+    "storagePath": null,
+    "endpoint": "cms/test1",
+    "ownerId": null,
+    "lastUpdatedBy": null,
+    "password": "",
+    "deleted": false
+  }
+]

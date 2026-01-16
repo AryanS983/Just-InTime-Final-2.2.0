@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0.0",
+  "records": [
+    {
+      "id": "T7WNGqjhRXquHFyleuzY",
+      "data": {
+        "variables": {},
+        "auth": {
+          "authConfigStore": {},
+          "currentAuthType": "INHERIT"
+        }
+      },
+      "name": "hackathon",
+      "type": "collection",
+      "description": "",
+      "collectionId": "",
+      "deleted": false
+    },
+    {
+      "name": "req-server",
+      "id": "ASYpbhRvlC8euP6i9Nxs",
+      "collectionId": "T7WNGqjhRXquHFyleuzY",
+      "deleted": false,
+      "type": "api",
+      "data": {
+        "scripts": {
+          "postResponse": "",
+          "preRequest": ""
+        },
+        "response": null,
+        "auth": {
+          "authConfigStore": {},
+          "currentAuthType": "INHERIT"
+        },
+        "request": {
+          "pathVariables": [],
+          "url": "http://localhost:4002/prompt",
+          "contentType": "text/plain",
+          "headers": [],
+          "method": "GET",
+          "queryParams": []
+        },
+        "type": "http"
+      }
+    },
+    {
+      "collectionId": "T7WNGqjhRXquHFyleuzY",
+      "deleted": false,
+      "id": "Otvj2l3WVCPCtlr0xR3Q",
+      "data": {
+        "type": "http",
+        "auth": {
+          "currentAuthType": "INHERIT",
+          "authConfigStore": {}
+        },
+        "request": {
+          "method": "GET",
+          "headers": [],
+          "queryParams": [],
+          "contentType": "text/plain",
+          "pathVariables": [],
+          "url": "https://user1766231582204.requestly.tech/cms/1"
+        },
+        "scripts": {
+          "postResponse": "",
+          "preRequest": ""
+        },
+        "response": null
+      },
+      "type": "api",
+      "name": "Untitled request"
+    },
+    {
+      "name": "Untitled request",
+      "type": "api",
+      "data": {
+        "type": "http",
+        "request": {
+          "url": "https://app.requestly.io/echo",
+          "method": "DELETE",
+          "headers": [],
+          "queryParams": [],
+          "body": "",
+          "contentType": "text/plain",
+          "pathVariables": []
+        },
+        "response": null,
+        "scripts": {
+          "preRequest": "",
+          "postResponse": ""
+        },
+        "auth": {
+          "currentAuthType": "INHERIT",
+          "authConfigStore": {}
+        }
+      },
+      "collectionId": "T7WNGqjhRXquHFyleuzY",
+      "deleted": false,
+      "id": "3iY5xveoyZWiUFVCfmXm"
+    },
+    {
+      "name": "Untitled request",
+      "type": "api",
+      "data": {
+        "type": "http",
+        "request": {
+          "url": "https://app.requestly.io/echo",
+          "method": "GET",
+          "headers": [],
+          "queryParams": [],
+          "body": "",
+          "contentType": "text/plain"
+        },
+        "response": null,
+        "scripts": {
+          "preRequest": "",
+          "postResponse": ""
+        },
+        "auth": {
+          "currentAuthType": "INHERIT",
+          "authConfigStore": {}
+        }
+      },
+      "collectionId": "T7WNGqjhRXquHFyleuzY",
+      "deleted": false,
+      "id": "KVyf2p4Jdpr1dYAk4QFY"
+    },
+    {
+      "name": "Untitled request",
+      "type": "api",
+      "data": {
+        "type": "http",
+        "request": {
+          "url": "http://localhost:4002/dashboard/config/routes",
+          "method": "POST",
+          "headers": [],
+          "queryParams": [],
+          "body": "",
+          "contentType": "text/plain",
+          "pathVariables": []
+        },
+        "response": null,
+        "scripts": {
+          "preRequest": "",
+          "postResponse": ""
+        },
+        "auth": {
+          "currentAuthType": "INHERIT",
+          "authConfigStore": {}
+        }
+      },
+      "collectionId": "T7WNGqjhRXquHFyleuzY",
+      "deleted": false,
+      "id": "CoALxNQjLavnH3BbXcJq"
+    }
+  ]
+}

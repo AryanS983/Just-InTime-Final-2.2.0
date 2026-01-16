@@ -1,0 +1,63 @@
+[
+  {
+    "createdBy": "browserstack-10481150",
+    "creationDate": 1768575578638,
+    "currentOwner": "browserstack-10481150",
+    "description": "",
+    "extensionRules": [
+      {
+        "action": {
+          "requestHeaders": [
+            {
+              "header": "authorization",
+              "operation": "set",
+              "value": "TOKEN123"
+            }
+          ],
+          "type": "modifyHeaders"
+        },
+        "condition": {
+          "excludedInitiatorDomains": [
+            "requestly.io"
+          ],
+          "excludedRequestDomains": [
+            "requestly.io"
+          ],
+          "isUrlFilterCaseSensitive": true,
+          "urlFilter": "http://localhost:3000/"
+        }
+      }
+    ],
+    "groupId": "",
+    "id": "Headers_qmws2",
+    "isSample": false,
+    "lastModifiedBy": "browserstack-10481150",
+    "modificationDate": 1768575662424,
+    "name": "headers-1768575578646",
+    "objectType": "rule",
+    "pairs": [
+      {
+        "id": "hdcgo",
+        "modifications": {
+          "Request": [
+            {
+              "header": "authorization",
+              "id": "6mjm5",
+              "type": "Add",
+              "value": "TOKEN123"
+            }
+          ]
+        },
+        "source": {
+          "key": "Url",
+          "operator": "Contains",
+          "value": "http://localhost:3000/"
+        }
+      }
+    ],
+    "ruleType": "Headers",
+    "schemaVersion": "3.0.0",
+    "status": "Inactive",
+    "version": 2
+  }
+]
